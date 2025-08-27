@@ -32,7 +32,7 @@ namespace EDAT_JD25_P02
             }
             DateTime fecha = new DateTime(r.Next(1940, 2010), r.Next(1, 12), r.Next(1, 29));
             char grupo = g[r.Next(g.Length)];
-            double salario = Math.Round(r.NextDouble() * 3000 + 1000, 2);
+            double salario = Math.Round(r.NextDouble() * 3000 + 1000, 4);
             bool seguro = r.Next(2) == 0;
             Empleado emp = new Empleado(numero, nombre, sexo, fecha, grupo, salario, seguro);
             l.Add(emp);
